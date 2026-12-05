@@ -1,5 +1,12 @@
-#Restoran
-
+html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+  New Content
+</body>
+</html> 
+ 
 <!DOCTYPE html>
 <html lang="uz">
 <head>
@@ -477,5 +484,3 @@ renderQR();
 renderAll();
 
 </script>
-</body>
-</html>
